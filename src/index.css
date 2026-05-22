@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mashina-red: #ef4444; /* red-500 */
+  --color-mashina-dark-red: #dc2626; /* red-600 */
+  --color-glass-white: rgba(255, 255, 255, 0.1);
+  --color-glass-white-hover: rgba(255, 255, 255, 0.2);
+  --color-glass-border: rgba(255, 255, 255, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-slate-100 min-h-screen antialiased selection:bg-red-500/30 selection:text-white;
+  }
+}
+
+.glass {
+  @apply backdrop-blur-md bg-white/10 border border-white/10;
+}
+
+.glass-xl {
+  @apply backdrop-blur-xl bg-white/5 border border-white/10 shadow-2xl;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

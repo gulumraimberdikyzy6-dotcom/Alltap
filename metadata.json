@@ -1,0 +1,8 @@
+{
+  "name": "Remix: ALLTAP.KG",
+  "description": "Recreation of a car marketplace with car search, listings, and filters.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
